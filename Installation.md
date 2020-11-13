@@ -5,7 +5,7 @@ For now you have to install dependencies manually:
 
     sudo apt install brightnessctl network-manager-gnome pulseaudio-utils playerctl xdg-desktop-portal swayidle swaylock redshift policykit-1-gnome mako kanshi gnome-keyring gnome-session-bin gnome-settings-daemon-common
 
-`mako` and `kanshi` are in the process of being packaged for Debian and will make there way to Ubuntu. Until then you can download the source of the Debian mako package repo for it and install it yourself.
+`mako` and `kanshi` are in the process of being packaged for Debian and will make their way to Ubuntu. Until then you can download the source of the Debian mako package repo for it and install it yourself.
 
 
     git clone https://salsa.debian.org/swaywm-team/mako.git
