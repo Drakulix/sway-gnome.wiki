@@ -11,7 +11,7 @@ For now you have to install dependencies manually:
     git clone https://salsa.debian.org/swaywm-team/mako.git
     cd mako
     sudo apt install devscripts
-    sudo apt get build-dep .
+    sudo apt-get build-dep .
     debuild -b -uc -us
     sudo dpkg -i ../mako*.deb
     cd ..
